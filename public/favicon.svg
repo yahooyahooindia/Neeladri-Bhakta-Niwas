@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <defs>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D4AF37" />
+      <stop offset="50%" stop-color="#B77A16" />
+      <stop offset="100%" stop-color="#7A4F0A" />
+    </linearGradient>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFDF9" />
+      <stop offset="100%" stop-color="#FFF3E2" />
+    </linearGradient>
+  </defs>
+  <!-- Background Circle with Gold Border -->
+  <circle cx="50" cy="50" r="47" fill="url(#bgGrad)" stroke="url(#goldGrad)" stroke-width="2.5" />
+  
+  <!-- Outer Ornate Ring -->
+  <circle cx="50" cy="50" r="42" fill="none" stroke="#D4AF37" stroke-width="0.8" stroke-dasharray="2,2" />
+
+  <!-- Temple-Arch Motif (Torana / Jharokha Arch) -->
+  <path d="M 50 16 
+           C 51.5 20, 55 22, 57 25 
+           C 66 28, 73 37, 73 50 
+           L 73 78 
+           L 68 78 
+           L 68 53 
+           C 68 41, 60 33, 50 33 
+           C 40 33, 32 41, 32 53 
+           L 32 78 
+           L 27 78 
+           L 27 50 
+           C 27 37, 34 28, 43 25 
+           C 45 22, 48.5 20, 50 16 Z" 
+        fill="url(#goldGrad)" />
+        
+  <!-- Base Pedestal Bar -->
+  <rect x="24" y="77" width="52" height="3" rx="1" fill="url(#goldGrad)" />
+  <rect x="29" y="81" width="42" height="1.5" rx="0.75" fill="#B77A16" />
+
+  <!-- Center Monogram "NB" -->
+  <text x="50" y="62" 
+        font-family="'Cormorant Garamond', Georgia, 'Times New Roman', serif" 
+        font-size="20" 
+        font-weight="700" 
+        letter-spacing="0.5" 
+        fill="#30251D" 
+        text-anchor="middle">NB</text>
+
+  <!-- Traditional Finial / Kalash Star at Peak -->
+  <circle cx="50" cy="14" r="2.2" fill="#D4AF37" />
+</svg>
