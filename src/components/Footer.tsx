@@ -52,16 +52,7 @@ export const Footer: React.FC<FooterProps> = ({ currentLang, onNavigate }) => {
                 <MapPin className="w-4 h-4 text-[#B77A16] shrink-0 mt-0.5" />
                 <span>{HOTEL_INFO.address}</span>
               </div>
-              <div className="flex items-center gap-2.5">
-                <Phone className="w-4 h-4 text-[#B77A16] shrink-0" />
-                <a
-                  href={HOTEL_INFO.phoneHref}
-                  onClick={() => trackCallClick('Footer Address')}
-                  className="hover:text-[#E9D7BC] font-semibold transition-colors"
-                >
-                  {HOTEL_INFO.phone}
-                </a>
-              </div>
+
             </div>
           </div>
 
@@ -167,14 +158,7 @@ export const Footer: React.FC<FooterProps> = ({ currentLang, onNavigate }) => {
                 <span>WhatsApp Booking</span>
               </a>
 
-              <a
-                href={HOTEL_INFO.phoneHref}
-                onClick={() => trackCallClick('Footer Phone')}
-                className="inline-flex items-center gap-2.5 px-4 py-2.5 rounded-md bg-[#3D3026] hover:bg-[#4d3d30] border border-[#B77A16]/40 text-[#FFF3E2] text-xs font-semibold tracking-wide transition-colors"
-              >
-                <Phone className="w-4 h-4 text-[#E9D7BC]" />
-                <span>Call Now: {HOTEL_INFO.phone}</span>
-              </a>
+
 
               <a
                 href={HOTEL_INFO.mapsSearchUrl}

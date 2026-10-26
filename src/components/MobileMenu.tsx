@@ -184,15 +184,6 @@ export const MobileMenu: React.FC<MobileMenuProps> = ({
           <span>Grand Road, Near Town Police Station, Puri</span>
         </div>
 
-        <div className="flex items-center justify-center gap-4">
-          <a
-            href={HOTEL_INFO.phoneHref}
-            className="inline-flex items-center gap-2 text-xs font-semibold text-[#30251D] hover:text-[#B77A16] py-1"
-          >
-            <Phone className="w-4 h-4 text-[#B77A16]" />
-            <span>{HOTEL_INFO.phone}</span>
-          </a>
-        </div>
 
         {/* Golden Book Now Button */}
         <button

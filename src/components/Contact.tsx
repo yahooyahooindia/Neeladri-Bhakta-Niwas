@@ -51,37 +51,15 @@ export const Contact: React.FC<ContactProps> = ({ currentLang }) => {
             Puri, Odisha – 752001, India
           </p>
 
-          <div className="inline-flex items-center gap-2 bg-[#FFF3E2] border border-[#E9D7BC] rounded-full px-5 py-2 mb-8">
-            <Phone className="w-4 h-4 text-[#B77A16]" />
-            <span className="text-xs text-[#30251D]/70">Direct Contact:</span>
-            <a
-              href={HOTEL_INFO.phoneHref}
-              onClick={() => trackCallClick('Contact Section Direct')}
-              className="font-bold text-sm text-[#30251D] hover:text-[#B77A16] transition-colors"
-            >
-              {HOTEL_INFO.phone}
-            </a>
-          </div>
-
-          {/* Golden Action Buttons: Call Now, WhatsApp Booking, Get Directions */}
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-3.5">
-            {/* Call Now */}
-            <a
-              href={HOTEL_INFO.phoneHref}
-              onClick={() => trackCallClick('Contact Section Button')}
-              className="py-3 px-4 rounded-md bg-[#30251D] hover:bg-[#48372b] text-white text-xs sm:text-sm font-semibold tracking-wide transition-all shadow-sm flex items-center justify-center gap-2 cursor-pointer"
-            >
-              <Phone className="w-4 h-4 text-[#E9D7BC]" />
-              <span>{t.callNow}</span>
-            </a>
-
+          {/* Golden Action Buttons: WhatsApp Booking, Get Directions */}
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             {/* WhatsApp Booking */}
             <a
               href={HOTEL_INFO.whatsappBaseUrl}
               target="_blank"
               rel="noopener noreferrer"
               onClick={() => trackWhatsAppClick('Contact Section Button', 'Direct Inquiry')}
-              className="py-3 px-4 rounded-md bg-[#B77A16] hover:bg-[#986510] active:scale-[0.98] text-white text-xs sm:text-sm font-semibold tracking-wide uppercase transition-all shadow-sm flex items-center justify-center gap-2 cursor-pointer"
+              className="py-3.5 px-6 rounded-md bg-[#B77A16] hover:bg-[#986510] active:scale-[0.98] text-white text-xs sm:text-sm font-semibold tracking-wide uppercase transition-all shadow-sm flex items-center justify-center gap-2 cursor-pointer"
             >
               <MessageSquare className="w-4 h-4" />
               <span>{t.whatsappBooking}</span>
@@ -93,7 +71,7 @@ export const Contact: React.FC<ContactProps> = ({ currentLang }) => {
               target="_blank"
               rel="noopener noreferrer"
               onClick={() => trackDirectionsClick('Contact Section Button')}
-              className="py-3 px-4 rounded-md border border-[#B77A16] text-[#B77A16] hover:bg-[#B77A16] hover:text-white text-xs sm:text-sm font-semibold tracking-wide transition-all shadow-xs flex items-center justify-center gap-2 cursor-pointer"
+              className="py-3.5 px-6 rounded-md border border-[#B77A16] text-[#B77A16] hover:bg-[#B77A16] hover:text-white text-xs sm:text-sm font-semibold tracking-wide transition-all shadow-xs flex items-center justify-center gap-2 cursor-pointer"
             >
               <Navigation className="w-4 h-4" />
               <span>{t.getDirections}</span>

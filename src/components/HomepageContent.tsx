@@ -126,7 +126,7 @@ export const HomepageContent: React.FC<HomepageContentProps> = ({
           {/* Section 3: Booking & Reservation Process */}
           <div className="space-y-4">
             <h3 className="font-serif text-2xl font-bold text-[#30251D]">
-              Seamless Hotel Room Booking in Puri via WhatsApp & Direct Phone
+              Seamless Hotel Room Booking in Puri via WhatsApp
             </h3>
             <p>
               In an era dominated by impersonal aggregator algorithms and third-party commission markups, our guests appreciate the simplicity of direct communication. Instead of navigating a complex <strong>hotel room booking app</strong> that charges inflated service fees, guests can complete their <strong>puri hotel booking</strong> and <strong>puri hotel online booking</strong> inquiry directly with our on-site front desk in seconds. Whether you are looking for <strong>online hotel room booking</strong> or seeking advice on Mangala Arati timings, our team answers your personalized questions immediately. For smooth, verified <strong>hotel room booking</strong>, our front desk provides genuine seasonal room tariffs with zero hidden charges.
@@ -169,15 +169,6 @@ export const HomepageContent: React.FC<HomepageContentProps> = ({
                   <MessageSquare className="w-4 h-4" />
                   <span>Inquire via WhatsApp (+91 84097 34586)</span>
                 </button>
-
-                <a
-                  href={HOTEL_INFO.phoneHref}
-                  onClick={() => trackCallClick('Homepage Content Section')}
-                  className="w-full py-2.5 px-4 rounded-md bg-[#30251D] hover:bg-[#48372b] text-white text-xs font-semibold tracking-wide transition-colors flex items-center justify-center gap-2 cursor-pointer"
-                >
-                  <Phone className="w-4 h-4 text-[#E9D7BC]" />
-                  <span>Call Reception: {HOTEL_INFO.phone}</span>
-                </a>
 
                 <button
                   onClick={onBookNowClick}

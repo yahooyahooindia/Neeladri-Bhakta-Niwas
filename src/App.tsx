@@ -347,8 +347,6 @@ export default function App() {
         onSelectForBookingForm={handleSelectRoomForInquiry}
       />
 
-      {/* Floating WhatsApp Button */}
-      <FloatingWhatsApp />
 
       {/* Mobile-only Sticky Booking Bar */}
       <MobileStickyBar currentLang={currentLang} />

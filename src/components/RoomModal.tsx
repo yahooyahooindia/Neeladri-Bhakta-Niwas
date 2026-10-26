@@ -131,7 +131,7 @@ export const RoomModal: React.FC<RoomModalProps> = ({
               </p>
             </div>
             <p className="text-xs text-[#30251D]/70 max-w-xs">
-              Direct booking inquiry via WhatsApp or phone. Rates depend on seasonal pilgrimage dates and availability.
+              Direct booking inquiry via WhatsApp. Rates depend on seasonal pilgrimage dates and availability.
             </p>
           </div>
         </div>

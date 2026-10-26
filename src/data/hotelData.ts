@@ -13,13 +13,7 @@ export const HOTEL_INFO = {
   whatsappBaseUrl: 'https://wa.me/918409734586',
   mapsSearchUrl: 'https://www.google.com/maps/search/?api=1&query=Neeladri+Bhakta+Niwas+Grand+Road+Near+Town+Police+Station+Puri+Odisha+752001',
   mapsEmbedUrl: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15012.339462551475!2d85.81555!3d19.80556!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a19c4129b4869c9%3A0x6b44766ec2dbd779!2sGrand%20Rd%2C%20Puri%2C%20Odisha%20752001!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin',
-  defaultWhatsappMessage: `Hello Neeladri Bhakta Niwas,
-
-I would like to inquire about room booking.
-
-Please share the available room types, prices, and booking details.
-
-Thank you.`,
+  defaultWhatsappMessage: 'Hello Neeladri Bhakta Niwas, I want to book a room. Please share availability and price.',
 };
 
 export const ROOMS_DATA: RoomInfo[] = [

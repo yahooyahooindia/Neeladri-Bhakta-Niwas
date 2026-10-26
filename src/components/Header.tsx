@@ -148,15 +148,6 @@ export const Header: React.FC<HeaderProps> = ({
             </button>
           </div>
 
-          {/* Quick Call Button (Desktop) */}
-          <a
-            href={HOTEL_INFO.phoneHref}
-            onClick={() => trackCallClick('Header Top Bar')}
-            className="hidden xl:inline-flex items-center gap-1.5 text-xs font-semibold text-[#30251D] hover:text-[#B77A16] transition-colors whitespace-nowrap"
-          >
-            <Phone className="w-3.5 h-3.5 text-[#B77A16]" />
-            <span>{HOTEL_INFO.phone}</span>
-          </a>
 
           {/* Primary Golden Book Now Button */}
           <button

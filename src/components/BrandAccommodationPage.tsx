@@ -72,14 +72,7 @@ Thank you.`;
               <span>Neeladri Bhakta Niwas Online Booking via WhatsApp</span>
             </button>
 
-            <a
-              href={HOTEL_INFO.phoneHref}
-              onClick={() => trackCallClick('Brand Page Call')}
-              className="px-6 py-3.5 rounded-md bg-[#30251D] hover:bg-[#48372b] text-white text-xs sm:text-sm font-semibold tracking-wide transition-all shadow-xs flex items-center gap-2 cursor-pointer"
-            >
-              <Phone className="w-4 h-4 text-[#E9D7BC]" />
-              <span>Contact Number: {HOTEL_INFO.phone}</span>
-            </a>
+
           </div>
         </div>
 
@@ -111,14 +104,7 @@ Thank you.`;
                   <MapPin className="w-4 h-4 text-[#B77A16] shrink-0 mt-0.5" />
                   <span><strong>Full Address:</strong> Grand Road, Near Town Police Station, Puri, Odisha – 752001, India</span>
                 </div>
-                <div className="flex items-center gap-2.5">
-                  <Phone className="w-4 h-4 text-[#B77A16] shrink-0" />
-                  <span><strong>Neeladri Bhakta Niwas Contact Number:</strong> 84097 34586</span>
-                </div>
-                <div className="flex items-center gap-2.5">
-                  <Phone className="w-4 h-4 text-[#B77A16] shrink-0" />
-                  <span><strong>Neeladri Bhakta Niwas Puri Contact Number:</strong> 84097 34586 (or <strong>niladri bhakta niwas puri contact number</strong>: 84097 34586)</span>
-                </div>
+
                 <div className="flex items-center gap-2.5">
                   <MessageSquare className="w-4 h-4 text-[#B77A16] shrink-0" />
                   <span><strong>WhatsApp Desk:</strong> +91 84097 34586</span>
@@ -152,7 +138,7 @@ Thank you.`;
           </p>
           <ol className="list-decimal pl-5 space-y-2 text-xs sm:text-sm text-[#30251D]/80">
             <li><strong>Step 1:</strong> Select from our verified rooms (Double Bed Room, Triple Bed Room, Four Bed Room, or 5+ Bed Family Group Room).</li>
-            <li><strong>Step 2:</strong> Tap the WhatsApp booking button or call our direct contact line (84097 34586).</li>
+            <li><strong>Step 2:</strong> Tap the WhatsApp booking button.</li>
             <li><strong>Step 3:</strong> Share your expected check-in date, check-out date, and total number of family members.</li>
             <li><strong>Step 4:</strong> Our reception desk verifies current room availability and quotes your genuine tariff with zero middleman surcharge.</li>
           </ol>

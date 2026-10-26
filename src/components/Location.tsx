@@ -53,15 +53,6 @@ export const Location: React.FC<LocationProps> = ({ currentLang }) => {
                 </div>
               </div>
 
-              <div className="flex items-center gap-3 mt-4 pt-4 border-t border-[#E9D7BC]/70 text-[#30251D]/80">
-                <Phone className="w-5 h-5 text-[#B77A16] shrink-0" />
-                <a
-                  href={HOTEL_INFO.phoneHref}
-                  className="text-sm font-semibold hover:text-[#B77A16] transition-colors"
-                >
-                  {HOTEL_INFO.phone}
-                </a>
-              </div>
 
               {/* Get Directions Button */}
               <div className="mt-6">

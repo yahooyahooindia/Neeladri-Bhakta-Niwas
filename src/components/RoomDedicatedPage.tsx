@@ -198,14 +198,6 @@ export const RoomDedicatedPage: React.FC<RoomDedicatedPageProps> = ({
                   <span>Fill Booking Form</span>
                 </button>
 
-                <a
-                  href={HOTEL_INFO.phoneHref}
-                  onClick={handlePhoneCall}
-                  className="w-full py-2.5 px-4 rounded-md border border-[#30251D]/20 hover:border-[#30251D] text-[#30251D] text-xs font-semibold transition-colors flex items-center justify-center gap-2 cursor-pointer"
-                >
-                  <Phone className="w-3.5 h-3.5 text-[#B77A16]" />
-                  <span>Call Reception: {HOTEL_INFO.phone}</span>
-                </a>
               </div>
 
               {/* Verified Trust Badges */}
