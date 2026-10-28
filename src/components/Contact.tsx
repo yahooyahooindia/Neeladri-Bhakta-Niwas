@@ -1,8 +1,8 @@
 import React from 'react';
 import { HOTEL_INFO, TRANSLATIONS } from '../data/hotelData';
 import { Language } from '../types';
-import { Phone, MessageSquare, Navigation, MapPin } from 'lucide-react';
-import { trackCallClick, trackWhatsAppClick, trackDirectionsClick } from '../utils/analytics';
+import { MessageSquare, Navigation, MapPin } from 'lucide-react';
+import { trackWhatsAppClick, trackDirectionsClick } from '../utils/analytics';
 
 interface ContactProps {
   currentLang: Language;

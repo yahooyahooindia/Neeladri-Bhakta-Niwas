@@ -1,8 +1,8 @@
 import React from 'react';
 import { HOTEL_INFO, TRANSLATIONS } from '../data/hotelData';
 import { Language, PageRoute } from '../types';
-import { MapPin, Phone, MessageSquare, Navigation, ArrowUp, ExternalLink } from 'lucide-react';
-import { trackCallClick, trackWhatsAppClick, trackDirectionsClick } from '../utils/analytics';
+import { MapPin, MessageSquare, Navigation, ArrowUp, ExternalLink } from 'lucide-react';
+import { trackWhatsAppClick, trackDirectionsClick } from '../utils/analytics';
 import { Logo } from './Logo';
 
 interface FooterProps {

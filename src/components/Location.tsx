@@ -1,7 +1,7 @@
 import React from 'react';
 import { HOTEL_INFO, NEARBY_LANDMARKS, TRANSLATIONS } from '../data/hotelData';
 import { Language } from '../types';
-import { MapPin, Navigation, Phone, ExternalLink } from 'lucide-react';
+import { MapPin, Navigation, ExternalLink } from 'lucide-react';
 
 interface LocationProps {
   currentLang: Language;

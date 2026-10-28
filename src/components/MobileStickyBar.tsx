@@ -1,8 +1,8 @@
 import React from 'react';
 import { HOTEL_INFO, TRANSLATIONS } from '../data/hotelData';
 import { Language } from '../types';
-import { Phone, MessageSquare } from 'lucide-react';
-import { trackCallClick, trackWhatsAppClick } from '../utils/analytics';
+import { MessageSquare } from 'lucide-react';
+import { trackWhatsAppClick } from '../utils/analytics';
 
 interface MobileStickyBarProps {
   currentLang: Language;

@@ -1,8 +1,8 @@
 import React from 'react';
 import { HOTEL_INFO, ROOMS_DATA } from '../data/hotelData';
 import { RoomInfo, Language, PageRoute } from '../types';
-import { Bed, Check, MessageSquare, Phone, Calendar, ArrowLeft, ShieldCheck, Clock } from 'lucide-react';
-import { trackWhatsAppClick, trackCallClick } from '../utils/analytics';
+import { Bed, Check, MessageSquare, Calendar, ArrowLeft, ShieldCheck, Clock } from 'lucide-react';
+import { trackWhatsAppClick } from '../utils/analytics';
 
 interface RoomDedicatedPageProps {
   room: RoomInfo;
@@ -26,10 +26,6 @@ export const RoomDedicatedPage: React.FC<RoomDedicatedPageProps> = ({
       '_blank',
       'noopener,noreferrer'
     );
-  };
-
-  const handlePhoneCall = () => {
-    trackCallClick(`Dedicated Page: ${room.name}`);
   };
 
   return (

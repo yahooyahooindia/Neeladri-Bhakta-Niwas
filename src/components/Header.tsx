@@ -1,8 +1,8 @@
 import React from 'react';
 import { HOTEL_INFO, TRANSLATIONS } from '../data/hotelData';
 import { Language, PageRoute } from '../types';
-import { Menu, Phone, MessageSquare } from 'lucide-react';
-import { trackCallClick, trackWhatsAppClick } from '../utils/analytics';
+import { Menu, MessageSquare } from 'lucide-react';
+import { trackWhatsAppClick } from '../utils/analytics';
 
 import { Logo } from './Logo';
 

@@ -1,8 +1,8 @@
 import React from 'react';
 import { HOTEL_INFO, ROOMS_DATA } from '../data/hotelData';
 import { Language, PageRoute, RoomInfo } from '../types';
-import { MapPin, Phone, MessageSquare, Navigation, Check, ShieldCheck, ArrowRight, HelpCircle } from 'lucide-react';
-import { trackWhatsAppClick, trackCallClick, trackDirectionsClick } from '../utils/analytics';
+import { MapPin, MessageSquare, Navigation, Check, ShieldCheck, ArrowRight, HelpCircle } from 'lucide-react';
+import { trackWhatsAppClick, trackDirectionsClick } from '../utils/analytics';
 
 interface BrandPageProps {
   currentLang: Language;

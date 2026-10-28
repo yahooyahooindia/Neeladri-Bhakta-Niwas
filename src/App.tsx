@@ -32,8 +32,9 @@ import { ROOMS_DATA, SEO_PAGE_METADATA } from './data/hotelData';
 import { Language, PageRoute, RoomInfo } from './types';
 
 // Map pathnames to routes
-const pathToRoute = (pathname: string): PageRoute => {
-  const clean = pathname.replace(/^\/+|\/+$/g, '');
+const pathToRoute = (pathname?: string): PageRoute => {
+  if (!pathname || typeof pathname !== 'string') return 'home';
+  const clean = pathname.split('?')[0].split('#')[0].replace(/^\/+|\/+$/g, '');
   if (clean === 'neeladri-bhakta-niwas-puri') return 'brand-puri';
   if (clean === 'hotel-near-jagannath-temple-puri') return 'temple-accommodation';
   if (clean === 'family-hotel-rooms-puri') return 'family-hotel-rooms';
@@ -61,8 +62,12 @@ export default function App() {
   // Handle URL history routing and synchronization
   useEffect(() => {
     const handleLocationChange = () => {
-      const detected = pathToRoute(window.location.pathname);
-      setCurrentRoute(detected);
+      try {
+        const detected = pathToRoute(window.location ? window.location.pathname : '/');
+        setCurrentRoute(detected);
+      } catch {
+        setCurrentRoute('home');
+      }
     };
 
     handleLocationChange();

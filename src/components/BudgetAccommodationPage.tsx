@@ -1,7 +1,7 @@
 import React from 'react';
 import { HOTEL_INFO, ROOMS_DATA } from '../data/hotelData';
 import { Language, PageRoute, RoomInfo } from '../types';
-import { Tag, ShieldCheck, Check, MessageSquare, Phone, ArrowLeft, Percent, AlertCircle } from 'lucide-react';
+import { Tag, ShieldCheck, Check, MessageSquare, ArrowLeft, Percent, AlertCircle } from 'lucide-react';
 import { trackWhatsAppClick } from '../utils/analytics';
 
 interface BudgetPageProps {

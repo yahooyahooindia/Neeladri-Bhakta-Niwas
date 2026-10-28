@@ -1,7 +1,7 @@
 import React from 'react';
 import { RoomInfo, Language } from '../types';
 import { HOTEL_INFO } from '../data/hotelData';
-import { X, Check, MessageSquare, Bed, Users, Shield, Calendar, Phone } from 'lucide-react';
+import { X, Check, MessageSquare, Bed, Calendar } from 'lucide-react';
 
 interface RoomModalProps {
   room: RoomInfo | null;
