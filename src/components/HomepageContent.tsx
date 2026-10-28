@@ -1,7 +1,7 @@
 import React from 'react';
 import { HOTEL_INFO } from '../data/hotelData';
 import { PageRoute } from '../types';
-import { Bed, Users, MapPin, MessageSquare, Calendar, ArrowRight, ShieldCheck } from 'lucide-react';
+import { MessageSquare, Calendar, ArrowRight } from 'lucide-react';
 import { trackWhatsAppClick } from '../utils/analytics';
 
 interface HomepageContentProps {

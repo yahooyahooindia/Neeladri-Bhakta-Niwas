@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { GALLERY_DATA, HOTEL_INFO, TRANSLATIONS } from '../data/hotelData';
 import { GalleryImage, Language, PageRoute } from '../types';
-import { X, ChevronLeft, ChevronRight, Maximize2, MessageSquare, Bed, Check } from 'lucide-react';
+import { X, ChevronLeft, ChevronRight, Maximize2, MessageSquare, Bed } from 'lucide-react';
 import { trackWhatsAppClick } from '../utils/analytics';
 
 interface GalleryProps {

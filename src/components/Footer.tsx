@@ -1,7 +1,7 @@
 import React from 'react';
 import { HOTEL_INFO, TRANSLATIONS } from '../data/hotelData';
 import { Language, PageRoute } from '../types';
-import { MapPin, MessageSquare, Navigation, ArrowUp, ExternalLink } from 'lucide-react';
+import { MapPin, MessageSquare, Navigation, ArrowUp } from 'lucide-react';
 import { trackWhatsAppClick, trackDirectionsClick } from '../utils/analytics';
 import { Logo } from './Logo';
 

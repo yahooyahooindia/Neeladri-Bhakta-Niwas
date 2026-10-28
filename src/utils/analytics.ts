@@ -35,14 +35,6 @@ export const trackWhatsAppClick = (source: string, roomType?: string) => {
   });
 };
 
-export const trackCallClick = (source: string) => {
-  trackEvent('call_button_click', {
-    event_category: 'Contact Conversion',
-    event_label: `Phone Call from ${source}`,
-    source,
-  });
-};
-
 export const trackFormSubmission = (roomType: string, guests: string) => {
   trackEvent('booking_inquiry_submit', {
     event_category: 'Inquiry Lead',

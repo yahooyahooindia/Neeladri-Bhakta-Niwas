@@ -1,7 +1,7 @@
 import React from 'react';
 import { HOTEL_INFO, ROOMS_DATA } from '../data/hotelData';
 import { Language, PageRoute, RoomInfo } from '../types';
-import { MapPin, Navigation, MessageSquare, Check, Compass, Shield, ArrowRight, Clock, Info } from 'lucide-react';
+import { Navigation, MessageSquare, Check } from 'lucide-react';
 import { trackWhatsAppClick, trackDirectionsClick } from '../utils/analytics';
 
 interface TemplePageProps {

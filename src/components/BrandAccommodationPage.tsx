@@ -1,7 +1,7 @@
 import React from 'react';
 import { HOTEL_INFO, ROOMS_DATA } from '../data/hotelData';
 import { Language, PageRoute, RoomInfo } from '../types';
-import { MapPin, MessageSquare, Navigation, Check, ShieldCheck, ArrowRight, HelpCircle } from 'lucide-react';
+import { MapPin, MessageSquare, Navigation, Check, ShieldCheck } from 'lucide-react';
 import { trackWhatsAppClick, trackDirectionsClick } from '../utils/analytics';
 
 interface BrandPageProps {
@@ -118,7 +118,7 @@ Thank you.`;
 
             <div className="rounded-xl overflow-hidden border border-[#E9D7BC] shadow-sm">
               <img
-                src="/src/assets/images/hotel_exterior_grand_road_1792949429027.jpg"
+                src="/src/assets/images/regenerated_image_1792954535772.webp"
                 alt="Neeladri Bhakta Niwas Puri property exterior"
                 className="w-full h-56 sm:h-64 object-cover"
                 referrerPolicy="no-referrer"

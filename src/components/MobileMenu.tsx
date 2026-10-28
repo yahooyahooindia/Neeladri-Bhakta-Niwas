@@ -1,5 +1,5 @@
 import React from 'react';
-import { HOTEL_INFO, TRANSLATIONS } from '../data/hotelData';
+import { TRANSLATIONS } from '../data/hotelData';
 import { Language, PageRoute } from '../types';
 import { X, MessageSquare, MapPin } from 'lucide-react';
 import { trackWhatsAppClick } from '../utils/analytics';

@@ -15,7 +15,6 @@ import { Amenities } from './components/Amenities';
 import { Gallery } from './components/Gallery';
 import { Location } from './components/Location';
 import { Contact } from './components/Contact';
-import { FloatingWhatsApp } from './components/FloatingWhatsApp';
 import { MobileStickyBar } from './components/MobileStickyBar';
 import { Footer } from './components/Footer';
 import { FAQSection } from './components/FAQSection';

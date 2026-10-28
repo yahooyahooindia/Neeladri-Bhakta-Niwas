@@ -1,7 +1,7 @@
 import React from 'react';
 import { HOTEL_INFO, ROOMS_DATA } from '../data/hotelData';
 import { Language, PageRoute, RoomInfo } from '../types';
-import { Users, Bed, Check, MessageSquare, ShieldCheck, HeartHandshake, Home, ArrowRight } from 'lucide-react';
+import { Check, MessageSquare } from 'lucide-react';
 import { trackWhatsAppClick } from '../utils/analytics';
 
 interface FamilyPageProps {

@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { FAQ_DATA, HOTEL_INFO, TRANSLATIONS } from '../data/hotelData';
 import { Language } from '../types';
-import { ChevronDown, MessageSquare, HelpCircle } from 'lucide-react';
+import { ChevronDown, MessageSquare } from 'lucide-react';
 import { trackWhatsAppClick } from '../utils/analytics';
 
 interface FAQSectionProps {

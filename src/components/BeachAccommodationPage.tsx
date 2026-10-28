@@ -1,7 +1,7 @@
 import React from 'react';
-import { HOTEL_INFO, ROOMS_DATA } from '../data/hotelData';
+import { HOTEL_INFO } from '../data/hotelData';
 import { Language, PageRoute, RoomInfo } from '../types';
-import { Waves, Navigation, Check, MessageSquare, ArrowLeft, MapPin } from 'lucide-react';
+import { Navigation, Check, MessageSquare } from 'lucide-react';
 import { trackWhatsAppClick, trackDirectionsClick } from '../utils/analytics';
 
 interface BeachPageProps {
