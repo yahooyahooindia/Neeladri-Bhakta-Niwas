@@ -4,6 +4,10 @@
   RewriteEngine On
   RewriteBase /
 
+  # Optional: Redirect non-www root domain to www canonical domain if root DNS points to server
+  # RewriteCond %{HTTP_HOST} ^neeladribhaktaniwasbooking\.com [NC]
+  # RewriteRule ^(.*)$ https://www.neeladribhaktaniwasbooking.com/$1 [R=301,L]
+
   # Allow direct access to existing files and directories
   RewriteCond %{REQUEST_FILENAME} -f [OR]
   RewriteCond %{REQUEST_FILENAME} -d
